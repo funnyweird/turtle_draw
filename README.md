@@ -1,7 +1,7 @@
 # Turtle Draw — Visão Computacional com ROS 2
 
-Ponderada da disciplina **Robótica e Visão Computacional**.
-Pipeline completa de visão computacional implementada do zero para extrair contornos de uma imagem e controlar a tartaruga do Turtlesim para desenhá-los.
+Ponderada da disciplina **Visão Computacional**.
+Pipeline completa de visão computacional implementada para extrair contornos de uma imagem e controlar a tartaruga do Turtlesim para desenhá-los.
 
 ## Pré-requisitos
 
